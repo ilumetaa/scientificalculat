@@ -28,3 +28,4 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+- The game lives unmodified in public/smashdown.html and is embedded full screen by src/routes/index.tsx; why: user requires original code untouched.
